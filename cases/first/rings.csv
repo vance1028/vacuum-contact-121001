@@ -1,0 +1,4 @@
+ring,start_radius,end_radius,pressure_low,pressure_high,one_piece_goal_radius
+outer,0.78,0.92,0.04,0.08,0.6
+middle,0.56,0.71,0.07,0.1,0.6
+inner,0.25,0.46,0.06,0.09,0.6
