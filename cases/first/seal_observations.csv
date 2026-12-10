@@ -1,0 +1,4 @@
+ring,lower_valid_pressure,upper_valid_pressure,largest_gap_observed
+outer,0.04,0.08,0.003
+middle,0.07,0.1,0.0
+inner,0.06,0.09,0.0

@@ -1,0 +1,3 @@
+request_id,applied_force_scale,inner_curvature_cap,outer_gap_cap
+nominal,1.0,0.09,0.004
+increased,1.18,0.09,0.004
