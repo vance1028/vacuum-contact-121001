@@ -1,0 +1,5 @@
+sector,start_angle,end_angle,opening_gap,minimum_vacuum,curvature_limit,advance_notice_sec
+S1,0,1.57,0.003,0.072,0.045,0.22
+S2,1.57,3.14,0.003,0.07,0.042,0.25
+S3,3.14,4.71,0.003,0.072,0.044,0.25
+S4,4.71,6.284,0.003,0.072,0.043,0.22

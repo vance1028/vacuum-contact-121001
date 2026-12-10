@@ -1,0 +1,4 @@
+work,sector,earliest_at,already_signed,requires_continuous_contact
+align,S4,0.81,1,1
+polish,S2,0.93,0,1
+polish,S3,1.32,0,1
