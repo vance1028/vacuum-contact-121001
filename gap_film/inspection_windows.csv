@@ -1,0 +1,3 @@
+job,window_start,window_end,needs_sector_pressure,wait_if_ambiguous
+limited_polish,0.59,0.86,1,0
+full_load,0.83,1.1,1,1

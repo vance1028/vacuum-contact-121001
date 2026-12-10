@@ -1,0 +1,4 @@
+ring,nominal_viscosity,compressibility,held_contact_delay,reconnect_after_magnitude
+outer,0.052,0.73,0.16,0.079
+middle,0.055,0.68,0.18,0.076
+inner,0.055,0.6,0.2,0.083
