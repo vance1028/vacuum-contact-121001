@@ -1,0 +1,3 @@
+action,minimum_feedback_time,available_rings,uses_normal_load_window
+isolated_outer,0.2,middle+inner,0
+wait_reseat,0.55,outer+middle+inner,1

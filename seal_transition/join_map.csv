@@ -1,0 +1,4 @@
+ring,neighbor,minimum_work_pressure,barrier_gap,release_delay
+outer,middle,0.041,0.0022,0.17
+middle,inner,0.066,0.0042,0.25
+inner,middle,0.08,0.0007,0.18
